@@ -1,4 +1,4 @@
-# Erick's Professional Portfolio Website
+# PETER's Professional Portfolio Website
 
 A modern, responsive multi-page portfolio website built with HTML5 semantic markup and professional CSS styling.
 
