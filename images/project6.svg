@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="proj6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9a56;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff6a88;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#proj6)"/>
+  
+  <!-- Book/Learning Icon -->
+  <g transform="translate(300, 200)">
+    <circle cx="0" cy="0" r="80" fill="white" opacity="0.2"/>
+    
+    <!-- Book -->
+    <rect x="-40" y="-30" width="80" height="60" fill="none" stroke="white" stroke-width="4" rx="5"/>
+    <line x1="0" y1="-30" x2="0" y2="30" stroke="white" stroke-width="3"/>
+    
+    <!-- Lines (text) -->
+    <line x1="-30" y1="-15" x2="25" y2="-15" stroke="white" stroke-width="2" opacity="0.7"/>
+    <line x1="-30" y1="-5" x2="25" y2="-5" stroke="white" stroke-width="2" opacity="0.7"/>
+    <line x1="-30" y1="5" x2="15" y2="5" stroke="white" stroke-width="2" opacity="0.7"/>
+    
+    <!-- Star -->
+    <path d="M 40 -35 L 45 -20 L 62 -20 L 50 -10 L 55 5 L 40 -5 L 25 5 L 30 -10 L 18 -20 L 35 -20 Z" 
+          fill="white" opacity="0.8"/>
+  </g>
+  
+  <text x="300" y="380" font-size="32" font-weight="bold" fill="white" text-anchor="middle">
+    Online Learning Platform
+  </text>
+</svg>
